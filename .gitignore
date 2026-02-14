@@ -1,0 +1,31 @@
+# Python# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+myenv/
+
+# VS Code
+.vscode/
+
+# PyLint
+.pylint.d/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build
+build/
+dist/
+
+# Game assets
+assets/
+
